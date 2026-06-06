@@ -3,7 +3,15 @@
     "allow": [
       "Bash(git --version)",
       "Bash(gh auth *)",
-      "Bash(git config *)"
+      "Bash(git config *)",
+      "Bash(git remote *)",
+      "Bash(git symbolic-ref *)",
+      "Bash(ls -d /d/all-source 2>/dev/null && echo \"EXISTS\" || echo \"NOT_FOUND\")",
+      "Bash(echo \"GIT_DIR_IN_D:\\\\\\\\\")",
+      "Bash(echo \"NO_GIT_IN_D:\\\\\\\\\")",
+      "Bash(git push *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
     ]
   }
 }
